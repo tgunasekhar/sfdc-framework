@@ -5,7 +5,8 @@ In your project import the parameters needed as a configuration data with name -
   Refresh_Token - Refresh token value
   Authorization - It's oAuth Client ID & Client Secret in format CLIENT_ID:CLIENT_SECRET
   Instance_URL - Your salesforce instance URL, e.g: https://YourInstanceName.sandbox.my.salesforce.com
-Import the flow services as-is & start using them in your project
+Create a http account under connectors. You can give any dummy URL & save. 
+Import the flow services as-is & start using them in your project. In each service map the dummy http account where http service is being called.
 You can implement similar framework for IBM webMethods On-Prem
 
 # Background
